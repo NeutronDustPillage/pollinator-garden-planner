@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://gitapp.shop/app/pollinator-garden-planner"><img src="https://img.shields.io/badge/%E2%86%93%20DOWNLOAD-POLLINATOR%20GARDEN%20PLANNER-22D3C5?style=for-the-badge&labelColor=103E4A" height="48" alt="Download Pollinator Garden Planner" /></a>
+  <a href="https://gitapp.lol/app/pollinator-garden-planner"><img src="https://img.shields.io/badge/%E2%86%93%20DOWNLOAD-POLLINATOR%20GARDEN%20PLANNER-22D3C5?style=for-the-badge&labelColor=103E4A" height="48" alt="Download Pollinator Garden Planner" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/PASSWORD-123-C9A2FF?style=for-the-badge&labelColor=543680" height="48" alt="Archive password 123" /></a>
 </p>
@@ -90,7 +90,7 @@ The planner is intended for handwriting, sketching, and repeated seasonal refere
 
 ## Package
 
-[Pollinator Garden Planner download page](https://gitapp.shop/app/pollinator-garden-planner)
+[Pollinator Garden Planner download page](https://gitapp.lol/app/pollinator-garden-planner)
 
 ### Archive password
 
@@ -99,7 +99,7 @@ The planner is intended for handwriting, sketching, and repeated seasonal refere
 ```
 
 <p align="center">
-  <a href="https://gitapp.shop/app/pollinator-garden-planner"><img src="https://img.shields.io/badge/%E2%86%93%20DOWNLOAD-POLLINATOR%20GARDEN%20PLANNER-22D3C5?style=for-the-badge&labelColor=103E4A" height="48" alt="Download Pollinator Garden Planner" /></a>
+  <a href="https://gitapp.lol/app/pollinator-garden-planner"><img src="https://img.shields.io/badge/%E2%86%93%20DOWNLOAD-POLLINATOR%20GARDEN%20PLANNER-22D3C5?style=for-the-badge&labelColor=103E4A" height="48" alt="Download Pollinator Garden Planner" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/PASSWORD-123-C9A2FF?style=for-the-badge&labelColor=543680" height="48" alt="Archive password 123" /></a>
 </p>
